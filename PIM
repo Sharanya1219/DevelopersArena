@@ -1,0 +1,41 @@
+def personal_info_manager():
+    print("=== Personal Information Manager ===\n")
+    
+    members = []
+    n = int(input("How many members do you want to add? "))
+
+    for i in range(1, n + 1):
+        print(f"\n--- Enter details for Member {i} ---")
+        name = input("Enter name: ")
+        age = input("Enter age: ")
+        city = input("Enter city: ")
+        hobbies = input("Enter hobbies (comma-separated): ")
+
+        hobby_list = [h.strip() for h in hobbies.split(",")]
+
+        # Storing member info as a dictionary
+        member = {
+            "name": name,
+            "age": age,
+            "city": city,
+            "hobbies": hobby_list
+        }
+        members.append(member)
+
+    # Display all members
+    print("\n======= All Member Profiles =======\n")
+    for idx, member in enumerate(members, 1):
+        print(f"Member {idx}:")
+        print(f"  Name   : {member['name']}")
+        print(f"  Age    : {member['age']}")
+        print(f"  City   : {member['city']}")
+        print("  Hobbies:")
+        for i, hobby in enumerate(member["hobbies"], 1):
+            print(f"    {i}. {hobby}")
+        print("----------------------------------")
+
+    print("\nThank you for using the Personal Information Manager!")
+    
+
+# Run the program
+personal_info_manager()
