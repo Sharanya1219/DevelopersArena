@@ -1,0 +1,41 @@
+# calculate grade 
+def calculate_grade(marks):
+    if marks >= 90:
+        return "O", "Excellent performance!"
+    elif marks >= 80:
+        return "A", "Great job!"
+    elif marks >= 70:
+        return "B", "Good work, keep improving."
+    elif marks >= 60:
+        return "C", "Fair performance, needs more effort."
+    elif marks >= 50:
+        return "D", "You passed, but improvement is needed."
+    else:
+        return "F", "Failed. Study harder next time."
+
+# List to store student results
+results = []
+
+while True:
+    name = input("Enter student name (or type 'exit' to stop): ")
+
+    if name.lower() == "exit":
+        break
+
+    marks = float(input("Enter marks (0–100): "))
+
+    grade, comment = calculate_grade(marks)
+
+    results.append({
+        "name": name,
+        "marks": marks,
+        "grade": grade,
+        "comment": comment
+    })
+
+    print(f"\n{name} - Grade: {grade} | {comment}\n")
+
+
+print("\n----- All Student Results -----")
+for i in results:
+    print(f"{i['name']}: Marks={i['marks']}, Grade={i['grade']}, Comment={i['comment']}")
