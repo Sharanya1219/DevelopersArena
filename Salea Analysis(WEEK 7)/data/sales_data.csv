@@ -1,0 +1,6 @@
+OrderID,Date,Product,Category,Customer,Quantity,Price,Region
+1001,2024-01-05,Laptop,Electronics,Alice,1,55000,South
+1002,2024-01-06,Mobile,Electronics,Bob,2,20000,North
+1003,2024-02-10,Chair,Furniture,Charlie,3,3500,East
+1004,2024-02-15,Desk,Furniture,Alice,1,12000,West
+1005,2024-03-01,Tablet,Electronics,David,2,15000,South
